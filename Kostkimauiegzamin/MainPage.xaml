@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Kostkimauiegzamin.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout 
+            Spacing="10"
+            Background="Beige"
+            >
+            <HorizontalStackLayout   Background="Brown">
+                <Label Text="Gra w kości. Autor Miłosz Todys"
+                   HeightRequest="50" VerticalTextAlignment="Center"   TextColor="White" FontSize="25" Padding="10,0,0,0"/>
+            </HorizontalStackLayout>
+
+            <Button 
+                Text="RZUĆ KOŚĆMI" WidthRequest="140" Background="Chocolate"
+                Clicked="roll"
+                />
+            <HorizontalStackLayout BackgroundColor="White" Spacing="13" Padding="10" >
+                <Image WidthRequest="100" Source="questionmark.png" x:Name="One"/>
+                <Image WidthRequest="100" Source="questionmark.png" x:Name="Two"/>
+                <Image WidthRequest="100" Source="questionmark.png" x:Name="Three"/>
+                <Image WidthRequest="100" Source="questionmark.png" x:Name="Four"/>
+                <Image WidthRequest="100" Source="questionmark.png" x:Name="Five"/>
+                <Image WidthRequest="100" Source="questionmark.png" x:Name="Six"/>
+            </HorizontalStackLayout>
+            <Label Text="Wynik tego losowania: 0" x:Name="Current" HorizontalOptions="Center" />
+            <Label Text="Wynik gry: 0" x:Name="Total" HorizontalOptions="Center"/>
+            <Button BackgroundColor="Chocolate" WidthRequest="140" Text="RESETUJ WYNIK" Clicked="Reset"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
